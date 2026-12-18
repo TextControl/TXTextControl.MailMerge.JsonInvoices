@@ -1,0 +1,47 @@
+{
+  "product": "TX Text Control Core SDK 34.0.5",
+  "framework": ".NET 10",
+  "testDate": "2026-12-18",
+  "documents": [
+    {
+      "invoice": "INV-2026-1201",
+      "dataRows": 3,
+      "docxItemRows": 3,
+      "pdfPages": 1,
+      "subtotal": "2273.00",
+      "tax": "227.30",
+      "total": "2500.30",
+      "customerIsolation": true,
+      "mergeFieldsRemoved": true
+    },
+    {
+      "invoice": "INV-2026-1202",
+      "dataRows": 2,
+      "docxItemRows": 2,
+      "pdfPages": 1,
+      "subtotal": "700.00",
+      "tax": "56.00",
+      "total": "756.00",
+      "customerIsolation": true,
+      "mergeFieldsRemoved": true
+    },
+    {
+      "case": "45-row pagination",
+      "pdfPages": 3,
+      "all45ItemsOnce": true,
+      "repeatedTableHeader": true,
+      "total": "989.51"
+    },
+    {
+      "case": "decimal rounding boundary",
+      "lineTotal": "1.01",
+      "tax": "0.10",
+      "grandTotal": "1.11"
+    }
+  ],
+  "invalidInputsRejected": [
+    "empty item array",
+    "missing customer",
+    "duplicate invoice number"
+  ]
+}

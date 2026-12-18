@@ -1,0 +1,8 @@
+bin/
+obj/
+Output/
+.vs/
+*.user
+*.license
+.env
+.env.*

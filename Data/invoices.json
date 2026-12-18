@@ -1,0 +1,43 @@
+[
+    {
+        "InvoiceNumber": "INV-2026-1201",
+        "InvoiceDate": "2026-12-18",
+        "DueDate": "2027-01-17",
+        "Customer": {
+            "Name": "Alpine Retail",
+            "Contact": { "Name": "Jamie Morgan" },
+            "Address": {
+                "Street": "120 Market Street",
+                "City": "Portland, OR",
+                "PostalCode": "97205",
+                "Country": "United States"
+            }
+        },
+        "Items": [
+            { "Description": "Invoice workflow design", "Quantity": 8, "UnitPrice": 125.00 },
+            { "Description": "Template implementation", "Quantity": 4, "UnitPrice": 175.00 },
+            { "Description": "Integration testing", "Quantity": 6, "UnitPrice": 95.50 }
+        ],
+        "TaxRate": 0.10
+    },
+    {
+        "InvoiceNumber": "INV-2026-1202",
+        "InvoiceDate": "2026-12-18",
+        "DueDate": "2027-01-17",
+        "Customer": {
+            "Name": "Northwind Services",
+            "Contact": { "Name": "Taylor Reed" },
+            "Address": {
+                "Street": "45 Harbor Avenue",
+                "City": "Seattle, WA",
+                "PostalCode": "98101",
+                "Country": "United States"
+            }
+        },
+        "Items": [
+            { "Description": "Document automation workshop", "Quantity": 2.5, "UnitPrice": 180.00 },
+            { "Description": "Invoice template review", "Quantity": 1, "UnitPrice": 250.00 }
+        ],
+        "TaxRate": 0.08
+    }
+]
